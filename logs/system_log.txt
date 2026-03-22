@@ -1,0 +1,2 @@
+signal: balance -> Earth A
+signal: noise -> Earth A

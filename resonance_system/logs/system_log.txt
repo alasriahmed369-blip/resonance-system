@@ -1,0 +1,21 @@
+signal: hello -> Earth A
+signal: alignment -> Earth A
+signal: alignment -> Earth A
+signal: alignment -> Earth A
+signal: lost -> Earth A
+signal: confusedexit -> Earth A
+signal: i love you -> Earth A
+signal: alignment -> Earth A
+signal: hello -> Earth A
+signal: hello -> Earth A
+signal: hello -> Earth A
+signal: hello -> Earth A
+signal: how are you? -> Earth A
+signal: this is an idea about improving the system -> Earth A
+signal: exitexit -> Earth A
+signal: pulse -> Earth A
+signal: drift -> Earth A
+signal: pulse -> Earth A
+signal: drift -> Earth A
+signal: pulse -> Earth A
+signal: drift -> Earth A
