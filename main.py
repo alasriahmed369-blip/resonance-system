@@ -20,11 +20,21 @@ def main():
         log_event(f"Signal received: {user_signal}")
 
         meaning = classify_signal(user_signal)
+        print(f"[pulse] classified as: {meaning}")
+       
+        if meaning == "greeting":
+            print("[pulse] type: safe / known")
+
+        elif meaning == "unclear":
+            print("[pulse] type: unclear / requires attention")
+            print("[boundary] unclear signal — holding before deeper processing")
+            continue
 
         enter_gateway(user_signal)
         imagine(user_signal)
         generate_insight(user_signal)
         respond(user_signal)
+        print("\n--- pulse complete ---\n")
 
         print()
 
